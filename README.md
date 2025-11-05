@@ -1,9 +1,3 @@
-Com certeza\! Baseado na descrição do seu desafio, preparei um modelo de `README.md` pronto para você copiar, colar no seu repositório GitHub e preencher com seus achados.
-
-Este modelo já inclui a estrutura, as seções e os placeholders para seus comandos e resultados.
-
------
-
 # 🛡️ Estudo de Ataques de Força Bruta e Mitigação
 
 Este repositório documenta um projeto prático de auditoria de segurança, focado na simulação de ataques de força bruta. Utilizando **Kali Linux** e a ferramenta **Medusa**, exploramos vulnerabilidades em serviços comuns (FTP, Web e SMB) em ambientes de laboratório controlados, como **Metasploitable 2** e **DVWA**.
